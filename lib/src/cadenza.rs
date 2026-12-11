@@ -89,10 +89,10 @@ pub struct CadenzaTableRow {
     #[serde(rename = "Wasserschutzgebiet")]
     pub water_protection_area: Option<String>,
 
-    #[serde(rename = "UTM-Rechtswert", deserialize_with = "zero_as_none")]
+    #[serde(rename = "UTM-Rechtswert", deserialize_with = "zero_as_none", default)]
     pub utm_easting: Option<u64>,
 
-    #[serde(rename = "UTM-Hochwert", deserialize_with = "zero_as_none")]
+    #[serde(rename = "UTM-Hochwert", deserialize_with = "zero_as_none", default)]
     pub utm_northing: Option<u64>
 }
 
